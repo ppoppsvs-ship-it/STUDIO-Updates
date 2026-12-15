@@ -1,0 +1,37 @@
+{
+  "name": "STUDIO Updates",
+  "identifier": "lol.uxy.studio.updates",
+  "sourceURL": "https://raw.githubusercontent.com/ppoppsvs-ship-it/STUDIO-Updates/main/source.json",
+  "iconURL": "https://github.com/ppoppsvs-ship-it/STUDIO-Updates/releases/download/v3.0-30-49664221906-1/icon.png",
+  "apps": [
+    {
+      "name": "STUDIO",
+      "bundleIdentifier": "lol.uxy.studio.ios",
+      "developerName": "STUDIO",
+      "subtitle": "本地预览图制作",
+      "localizedDescription": "离线拼图、编号与水印工具。",
+      "iconURL": "https://github.com/ppoppsvs-ship-it/STUDIO-Updates/releases/download/v3.0-30-49664221906-1/icon.png",
+      "category": "photo-video",
+      "tintColor": "#202124",
+      "versions": [
+        {
+          "version": "3.0",
+          "buildVersion": "30",
+          "date": "2026-12-15T22:33:03+00:00",
+          "localizedDescription": "STUDIO 3.0 (build 30)",
+          "downloadURL": "https://github.com/ppoppsvs-ship-it/STUDIO-Updates/releases/download/v3.0-30-49664221906-1/STUDIO.ipa",
+          "size": 365239,
+          "sha256": "bbcda87759b6975e3b0bda9517775309640affb01f0b39d0e8855b45481e8c55",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryAddUsageDescription": "保存制作完成的图片到相册"
+        }
+      }
+    }
+  ],
+  "news": []
+}
