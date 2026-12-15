@@ -2,7 +2,7 @@
   "name": "STUDIO Updates",
   "identifier": "lol.uxy.studio.updates",
   "sourceURL": "https://raw.githubusercontent.com/ppoppsvs-ship-it/STUDIO-Updates/main/source.json",
-  "iconURL": "https://github.com/ppoppsvs-ship-it/STUDIO-Updates/releases/download/v3.0-30-49664221906-1/icon.png",
+  "iconURL": "https://github.com/ppoppsvs-ship-it/STUDIO-Updates/releases/download/v3.1-31-49672954590-1/icon.png",
   "apps": [
     {
       "name": "STUDIO",
@@ -10,10 +10,20 @@
       "developerName": "STUDIO",
       "subtitle": "本地预览图制作",
       "localizedDescription": "离线拼图、编号与水印工具。",
-      "iconURL": "https://github.com/ppoppsvs-ship-it/STUDIO-Updates/releases/download/v3.0-30-49664221906-1/icon.png",
+      "iconURL": "https://github.com/ppoppsvs-ship-it/STUDIO-Updates/releases/download/v3.1-31-49672954590-1/icon.png",
       "category": "photo-video",
       "tintColor": "#202124",
       "versions": [
+        {
+          "version": "3.1",
+          "buildVersion": "31",
+          "date": "2026-12-15T23:22:11+00:00",
+          "localizedDescription": "STUDIO 3.1 (build 31)",
+          "downloadURL": "https://github.com/ppoppsvs-ship-it/STUDIO-Updates/releases/download/v3.1-31-49672954590-1/STUDIO.ipa",
+          "size": 373227,
+          "sha256": "61fabb06f0e94195b43c955e4bfc339843ccc7b585499a263070cdfa79e95663",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "3.0",
           "buildVersion": "30",
@@ -28,7 +38,9 @@
       "appPermissions": {
         "entitlements": [],
         "privacy": {
-          "NSPhotoLibraryAddUsageDescription": "保存制作完成的图片到相册"
+          "NSFaceIDUsageDescription": "解锁 STUDIO 私人工作台",
+          "NSPhotoLibraryAddUsageDescription": "保存制作完成的图片到相册",
+          "NSPhotoLibraryUsageDescription": "选择图片及上传图库"
         }
       }
     }
