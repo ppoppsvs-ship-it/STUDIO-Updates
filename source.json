@@ -2,7 +2,7 @@
   "name": "STUDIO Updates",
   "identifier": "lol.uxy.studio.updates",
   "sourceURL": "https://raw.githubusercontent.com/ppoppsvs-ship-it/STUDIO-Updates/main/source.json",
-  "iconURL": "https://github.com/ppoppsvs-ship-it/STUDIO-Updates/releases/download/v3.2-32-49683344084-1/icon.png",
+  "iconURL": "https://github.com/ppoppsvs-ship-it/STUDIO-Updates/releases/download/v3.3-33-49707569645-1/icon.png",
   "apps": [
     {
       "name": "STUDIO",
@@ -10,10 +10,20 @@
       "developerName": "STUDIO",
       "subtitle": "本地预览图制作",
       "localizedDescription": "离线拼图、编号与水印工具。",
-      "iconURL": "https://github.com/ppoppsvs-ship-it/STUDIO-Updates/releases/download/v3.2-32-49683344084-1/icon.png",
+      "iconURL": "https://github.com/ppoppsvs-ship-it/STUDIO-Updates/releases/download/v3.3-33-49707569645-1/icon.png",
       "category": "photo-video",
       "tintColor": "#202124",
       "versions": [
+        {
+          "version": "3.3",
+          "buildVersion": "33",
+          "date": "2026-12-16T03:09:44+00:00",
+          "localizedDescription": "STUDIO 3.3 (build 33)",
+          "downloadURL": "https://github.com/ppoppsvs-ship-it/STUDIO-Updates/releases/download/v3.3-33-49707569645-1/STUDIO.ipa",
+          "size": 390081,
+          "sha256": "7bae63cf3621e1ce08fb914e05421cac113c2e45ed3c87a502c2f235e631a8e9",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "3.2",
           "buildVersion": "32",
