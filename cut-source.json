@@ -2,7 +2,7 @@
   "name": "CUT Updates",
   "identifier": "com.uxy.cut.updates",
   "sourceURL": "https://raw.githubusercontent.com/ppoppsvs-ship-it/STUDIO-Updates/main/cut-source.json",
-  "iconURL": "https://github.com/ppoppsvs-ship-it/STUDIO-Updates/releases/download/cut-v0.1.0-4-50676019136-1/cut-icon.png",
+  "iconURL": "https://github.com/ppoppsvs-ship-it/STUDIO-Updates/releases/download/cut-v0.1.1-5-50677947794-1/cut-icon.png",
   "apps": [
     {
       "name": "CUT",
@@ -10,10 +10,20 @@
       "developerName": "CUT",
       "subtitle": "本地视频剪辑",
       "localizedDescription": "离线视频与照片剪辑工具。",
-      "iconURL": "https://github.com/ppoppsvs-ship-it/STUDIO-Updates/releases/download/cut-v0.1.0-4-50676019136-1/cut-icon.png",
+      "iconURL": "https://github.com/ppoppsvs-ship-it/STUDIO-Updates/releases/download/cut-v0.1.1-5-50677947794-1/cut-icon.png",
       "category": "photo-video",
       "tintColor": "#202124",
       "versions": [
+        {
+          "version": "0.1.1",
+          "buildVersion": "5",
+          "date": "2026-12-20T20:47:49+00:00",
+          "localizedDescription": "CUT 0.1.1 (Build 5)",
+          "downloadURL": "https://github.com/ppoppsvs-ship-it/STUDIO-Updates/releases/download/cut-v0.1.1-5-50677947794-1/CUT.ipa",
+          "size": 395980,
+          "sha256": "2e23e0b2c64a5c9b05cf651c2f3bdf565eafbce5cf1f2b994b9549f3f896c5a7",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "0.1.0",
           "buildVersion": "4",
