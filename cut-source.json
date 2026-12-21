@@ -2,7 +2,7 @@
   "name": "CUT Updates",
   "identifier": "com.uxy.cut.updates",
   "sourceURL": "https://raw.githubusercontent.com/ppoppsvs-ship-it/STUDIO-Updates/main/cut-source.json",
-  "iconURL": "https://github.com/ppoppsvs-ship-it/STUDIO-Updates/releases/download/cut-v0.1.2-6-50684019956-1/cut-icon.png",
+  "iconURL": "https://github.com/ppoppsvs-ship-it/STUDIO-Updates/releases/download/cut-v0.2.0-7-50700109843-1/cut-icon.png",
   "apps": [
     {
       "name": "CUT",
@@ -10,10 +10,20 @@
       "developerName": "CUT",
       "subtitle": "本地视频剪辑",
       "localizedDescription": "离线视频与照片剪辑工具。",
-      "iconURL": "https://github.com/ppoppsvs-ship-it/STUDIO-Updates/releases/download/cut-v0.1.2-6-50684019956-1/cut-icon.png",
+      "iconURL": "https://github.com/ppoppsvs-ship-it/STUDIO-Updates/releases/download/cut-v0.2.0-7-50700109843-1/cut-icon.png",
       "category": "photo-video",
       "tintColor": "#202124",
       "versions": [
+        {
+          "version": "0.2.0",
+          "buildVersion": "7",
+          "date": "2026-12-21T00:20:32+00:00",
+          "localizedDescription": "CUT 0.2.0 (Build 7)",
+          "downloadURL": "https://github.com/ppoppsvs-ship-it/STUDIO-Updates/releases/download/cut-v0.2.0-7-50700109843-1/CUT.ipa",
+          "size": 965003,
+          "sha256": "40d5b8d15fb0cb268445b89e7ff4ec2e04f79bfa7dcad020ed830878b6098aae",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "0.1.2",
           "buildVersion": "6",
@@ -49,7 +59,7 @@
         "entitlements": [],
         "privacy": {
           "NSPhotoLibraryAddUsageDescription": "用于将剪辑完成的视频保存到你的相册。",
-          "NSPhotoLibraryUsageDescription": "用于查找或创建 CUT 相簿并归档导出的视频。"
+          "NSPhotoLibraryUsageDescription": "用于查找或创建 MOTION 相簿并归档导出的视频。"
         }
       }
     }
